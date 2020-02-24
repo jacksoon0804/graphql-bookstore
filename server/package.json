@@ -1,0 +1,42 @@
+{
+	"name": "graphql-bookstore",
+	"version": "1.0.0",
+	"description": "A basic Graphql Bookstore",
+	"exports": "./dist/index.js",
+	"type": "module",
+	"private": true,
+	"license": "MIT",
+	"author": {
+		"name": "Pritam Kundu",
+		"email": "jacksoon0804@outlook.com",
+		"url": "https://github.com/jacksoon0804"
+	},
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"build": "npm i --only=dev && pkgroll",
+		"start": "node dist/index.js",
+		"dev": "nodemon"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/jacksoon0804/graphql-bookstore
+	},
+	"keywords": [
+		"typescript",
+		"graphQL",
+		"nodeJS"
+	],
+	"dependencies": {
+		"@apollo/server": "^5.5.1",
+		"dotenv": "^17.4.2",
+		"graphql": "^16.14.0",
+		"nanoid": "^5.1.11"
+	},
+	"devDependencies": {
+		"@types/node": "^25.9.1",
+		"nodemon": "^3.1.14",
+		"pkgroll": "^2.27.0",
+		"tsx": "^4.22.0",
+		"typescript": "^6.0.3"
+	}
+}
